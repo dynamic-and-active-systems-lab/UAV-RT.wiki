@@ -1,0 +1,9 @@
+# Step 1: Imaging
+To install an operating system to the UDOO it is necessary to create a bootable flash drive. While summary instructions are provided below, it is easiest to follow the directions provided on the UDOO website. Follow the Getting Started link and scroll down to Chapter Three. The Getting Started link shows how to install Windows and Ubuntu onto the UDOO, but we are going to use Linux Mint (an offshoot of Ubuntu) on the UDOO. The first step is to download the required OS system onto a USB drive. The operating system used is a Linux based OS and will run the required software on the UDOO. Once installed to the USB, the USB can be plugged into the UDOO and the operating system installed onto the microSD card. Again, for a video explanation on how to create a bootable flash drive reference Chapter Three on [UDOO's getting started webpage](https://www.udoo.org/get-started-x86/)
+### Install Steps
+1. Download the latest Linux Mint OS
+2. Format your flash drive to "FAT32"
+3. Open UNetbootin and choose the "Diskimage" option towards the bottom of the window. Make sure the blank USB you intend to download the image to is plugged into the computer  before you attempt to mount the OS to the USB
+4. You should have already downloaded the Linux Mint OS from the website, that file will be an ISO file. You will need to select that file in the UNetbootin menu
+5. Now double check that you are selecting the right drive to mount it to and begin imaging (if you do not see your  flash drive, plug in the flash drive and relaunch UNetbootin)
+6. Once the imaging is finished eject the flash drive and plug it into your UDOO
